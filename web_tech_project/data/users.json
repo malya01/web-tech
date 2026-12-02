@@ -1,0 +1,35 @@
+[
+  {
+    "id": "usr_admin_1",
+    "name": "Campus Security & Admin",
+    "email": "admin@findit.college",
+    "roll_no": "FAC-ADMIN-01",
+    "department": "Campus Administration",
+    "password": "$2y$10$F5rvqiqb13BUkioGAOg7j.47yeeQ0FJaIIy3R8jvXMabD24n.ju2C",
+    "role": "admin",
+    "phone": "+91 98765 43210",
+    "created_at": "2026-11-01 10:00:00"
+  },
+  {
+    "id": "usr_student_1",
+    "name": "Rahul Sharma",
+    "email": "student@campus.edu",
+    "roll_no": "MCA2024-042",
+    "department": "Master of Computer Applications",
+    "password": "$2y$10$Rv4Qo5VUw7qEcJ6aeEmzf.pOOAqgZfRG7YHt/t/TNiMa.VeEToapq",
+    "role": "student",
+    "phone": "+91 98123 45678",
+    "created_at": "2026-11-05 14:30:00"
+  },
+  {
+    "id": "usr_student_2",
+    "name": "Priya Verma",
+    "email": "priya.verma@campus.edu",
+    "roll_no": "BTECH-CS-118",
+    "department": "Computer Science & Engineering",
+    "password": "$2y$10$Rv4Qo5VUw7qEcJ6aeEmzf.pOOAqgZfRG7YHt/t/TNiMa.VeEToapq",
+    "role": "student",
+    "phone": "+91 98987 65432",
+    "created_at": "2026-11-10 09:15:00"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "clm_71a001",
+    "item_id": "itm_65f1a04",
+    "item_title": "Student ID Card - CSE 3rd Year",
+    "claimant_id": "usr_student_2",
+    "claimant_name": "Priya Verma",
+    "claimant_email": "priya.verma@campus.edu",
+    "claimant_phone": "+91 98987 65432",
+    "proof_description": "My student ID card with roll number BTECH-CS-118, photo and signature matched with department records.",
+    "status": "approved",
+    "created_at": "2026-11-13 18:00:00",
+    "reviewed_at": "2026-11-14 10:15:00"
+  },
+  {
+    "id": "clm_71a002",
+    "item_id": "itm_65f1a01",
+    "item_title": "Casio FX-991EX Scientific Calculator",
+    "claimant_id": "usr_student_1",
+    "claimant_name": "Rahul Sharma",
+    "claimant_email": "student@campus.edu",
+    "claimant_phone": "+91 98123 45678",
+    "proof_description": "Inside the slide-on battery compartment cover, my initials 'RS' are written in black permanent marker. The solar cell has a tiny hairline scratch on top left.",
+    "status": "pending",
+    "created_at": "2026-11-15 15:30:00",
+    "reviewed_at": null
+  }
+]

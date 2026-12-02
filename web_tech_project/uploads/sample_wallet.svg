@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <rect width="400" height="300" fill="#FEF2F2"/>
+  <rect x="110" y="70" width="180" height="150" rx="14" fill="#1E293B"/>
+  <path d="M110 90 Q 200 110 290 90" stroke="#0F172A" stroke-width="4" fill="none"/>
+  <rect x="240" y="125" width="55" height="40" rx="8" fill="#334155"/>
+  <circle cx="255" cy="145" r="5" fill="#FBBF24"/>
+  <path d="M125 100 L 275 100" stroke="#475569" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="200" y="255" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#991B1B">Black Leather Wallet</text>
+</svg>
